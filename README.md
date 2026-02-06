@@ -54,7 +54,7 @@ This is a backend API for managing user notes. It provides functionalities for u
     ```bash
     npm run dev
     ```
-    The API will be running on `http://localhost:3000` (or the port specified in your `.env` file).
+    The API will be running on `http://localhost:3000` (or the port specified in your `.env` file). You can access the API documentation (Swagger UI) at `http://localhost:3000/api-docs/#`.
 
 5.  **Build and run in production mode:**
     ```bash
