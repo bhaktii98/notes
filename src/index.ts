@@ -42,8 +42,8 @@ async function startServer() {
   try {
     await db.ensureInitialized();
     app.listen(PORT, () => {
-      console.log(`🚀 Server is running on http://localhost:${PORT}`);
-      console.log(`📚 API Documentation: http://localhost:${PORT}/api-docs`);
+      console.log(` Server is running on http://localhost:${PORT}`);
+      console.log(` API Documentation: http://localhost:${PORT}/api-docs`);
     });
   } catch (error) {
     console.error('Failed to start server:', error);
