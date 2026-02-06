@@ -1,4 +1,8 @@
-# Notes Backend API
+# NOTES BACKEND API
+
+# DRIVE LINK FOR VIDEO AND ZIP FILE: https://drive.google.com/drive/folders/1HOriFoddeY9i4fgAijIEabyiMMwqiCKY?usp=sharing
+
+
 
 This is a backend API for managing user notes. It provides functionalities for user authentication, creating, reading, updating, and deleting notes.
 
