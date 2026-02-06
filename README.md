@@ -25,7 +25,7 @@ This is a backend API for managing user notes. It provides functionalities for u
 
 1.  **Clone the repository:**
     ```bash
-    git clone <repository_url>
+    git clone [<repository_url>](https://github.com/bhaktii98/notes.git)
     cd notes_backend
     ```
 
